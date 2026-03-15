@@ -1,0 +1,1 @@
+Bliv færdig med produkt der virker, med alle tasks implementeret og klar til test (til og med torsdag)
