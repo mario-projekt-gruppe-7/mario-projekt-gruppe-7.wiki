@@ -13,3 +13,5 @@ Se vores [[Spørgsmål til Cay og Jakob]]
 Følg den officielle [Scrum Guide](https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-US.pdf)
 
 Se [[Sprint 1]]
+
+Se [[modeller]]
