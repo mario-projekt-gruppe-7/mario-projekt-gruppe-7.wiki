@@ -1,6 +1,6 @@
 ### Velkommen til Scrum projektet Mario, som du er udvikler for.
 
-Se vores [[Definition of Done]]
+Se vores [[Definition of Done (FURBS)]]
 
 Se vores [[Product Goal]]
 
