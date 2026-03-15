@@ -4,6 +4,8 @@ Se vores [[Definition of Done]]
 
 Se vores [[Product Goal]]
 
+[[Sprint Goal]]
+
 Se vores [[Noter til fremlæggelse]]
 
 Se vores [[Spørgsmål til Cay og Jakob]]
