@@ -1,5 +1,6 @@
 Domænemodel  
-<img width="620" height="528" alt="Screenshot 2026-03-16 at 11 07 38" src="https://github.com/user-attachments/assets/a8b7468d-a93d-4f04-93e1-345cdbda21a2" />
+<img width="628" height="539" alt="Screenshot 2026-03-17 at 12 31 36" src="https://github.com/user-attachments/assets/95848218-b614-4f04-8c0e-05854a640c64" />
+
 
 
 State Machine Diagram  
