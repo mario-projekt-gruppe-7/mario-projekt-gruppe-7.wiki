@@ -1,5 +1,6 @@
 Domænemodel  
-<img width="757" height="557" alt="Screenshot 2026-03-18 at 12 29 13" src="https://github.com/user-attachments/assets/336d6639-7bec-4abd-bc19-e5f009b58486" />
+
+<img width="769" height="551" alt="Screenshot 2026-03-18 at 13 13 46" src="https://github.com/user-attachments/assets/fd6a7b6b-3d49-4cc7-b721-bf6056b17958" />
 
 
 
