@@ -9,3 +9,8 @@ State Machine Diagram
 
 Risiko analyse og tabel  
 <img width="1521" height="555" alt="Screenshot 2026-03-17 at 11 13 40" src="https://github.com/user-attachments/assets/9ccd0707-1b2a-48ab-8588-5f2bfe14c50c" />
+
+
+
+burndown chart sprint 1
+<img width="634" height="375" alt="image" src="https://github.com/user-attachments/assets/9e0add33-856c-44ad-8dce-2d336aa13569" />
