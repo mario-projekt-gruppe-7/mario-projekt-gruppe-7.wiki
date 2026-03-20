@@ -4,6 +4,7 @@
 <details>
 <summary>   ↳ ... bash (Mac) </summary>
 
+...you can go to the terminal in intelliJ using `Option` + `F12`
 
 #### Create and go to feature branch
 ```bash
