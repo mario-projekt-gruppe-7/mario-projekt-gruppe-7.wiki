@@ -4,7 +4,10 @@
 <details>
 <summary>   ↳ ... bash (Mac) </summary>
 
-...you can go to the terminal in intelliJ using `Option` + `F12`
+  
+💡tip: you can go to the terminal with following shortcuts: 
+- IntelliJ: `Option` + `F12` 
+- VS Code: `Ctrl` + `` ` `` 
 
 #### Create and go to feature branch
 ```bash
