@@ -1,8 +1,13 @@
+
+
+## Feature Branching workflow
+
+Click to navigate ...
 <details>
 <summary>   Terminal </summary>
 
 <details>
-<summary>   ↳ ... bash (Mac) </summary>
+<summary> ... ↳ bash (Mac) </summary>
 
   
 💡tip: you can go to the terminal with following shortcuts: 
@@ -68,10 +73,9 @@ git checkout main
 
 
 </details>
-
 <details>
 
-<summary>   ↳ ... Windows</summary>
+<summary> ... ↳ Windows</summary>
 
 
 #### Create and go to feature branch
@@ -86,17 +90,16 @@ git checkout main
 
 
 </details>
-
 </details>
 
 <details>
-<summary>... IntelliJ</summary>
+<summary>... ↳ IntelliJ</summary>
 
 <details>
-<summary>   ↳ ... shortcuts</summary>
+<summary>... ... ↳ shortcuts</summary>
 
 <details>
-<summary>   ↳ ... ... Mac</summary>
+<summary>... ... ... ↳ Mac</summary>
 
 #### Create and go to feature branch
 `⌘` + `Shift` + `A` → type “New Branch”
@@ -115,10 +118,9 @@ you can also try a shortcut mapped to the Git widget navigation
 `⌘` + `Shift` + `A` → type “git branches”. Select `main`
 
 </details>
-
 <details>
 
-<summary>   ↳ ... ... Windows</summary>
+<summary> ... ... ... ↳ Windows</summary>
 
 #### Create and go to feature branch
 `Ctrl` + `Shift` + `A` → type “New Branch”
@@ -137,11 +139,9 @@ you can also try a shortcut mapped to the Git widget navigation
 `Ctrl` + `Shift` + `A` → type “git branches”. Select `main`
 
 </details>
-
 </details>
-
 <details>
- <summary>↳ ... GUI navigation </summary>
+ <summary> ... ↳ GUI navigation </summary>
 
 #### Create and go to feature branch
 #### Add
@@ -152,6 +152,58 @@ you can also try a shortcut mapped to the Git widget navigation
 #### Review and merge pull request with main
 #### Go to main branch
 </details>
+</details>
+
+## Cowboy workflow using stashing
+<details>
+<summary>   Terminal </summary>
+
+First make sure your code runs without errors. 
+
+Save a "draft" of your recent work, and remove it from your view so you see the last commit instead.
+```bash
+git stash
+```
+Fetch the most recently pushed commit.
+```bash
+git pull
+```
+
+If there is nothing in the cloud to pull, just run step (A) else move to step (B). In either case continue step (C)
+
+(A) get your most recent "draft" back from the top of the stack
+```bash
+git stash apply
+```
+
+(B) else from IntelliJ navigate to...
+
+-> Commit (in left panel)
+
+-> Stash (up left corner)
+
+-> select the top stash, the first in the list
+
+-> Click apply (there should now be a notification in the left bottom corner)
+    (and if there is a merge conflict, you have to navigate through that as well)
+
+(C)
+Make sure you are in the root directory.
+Stage all changes to be included in the commit.
+```bash
+git add .
+```
+Then you initiate a new commit
+```bash
+git commit -m "Describe your changes"
+```
+Upload the commit to the shared Github Repository
+```bash
+git push
+```
+
+</details>
+
 
 
 
