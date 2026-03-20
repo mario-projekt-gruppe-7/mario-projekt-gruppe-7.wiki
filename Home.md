@@ -16,4 +16,4 @@ Se [[Sprint 1]]
 
 Se [[modeller]]
 
-[[Git Arbejdsgang]]
+[[Git Documentation]]
