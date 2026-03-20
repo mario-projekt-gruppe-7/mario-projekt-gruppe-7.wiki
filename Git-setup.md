@@ -7,7 +7,7 @@ Hvis du ikke allerede har en GitHub-konto, kan du oprette en gratis her: [GitHub
 ## 2. Tilføj din SSH-nøgle
 
 For at gøre det nemmere at pushe kode til GitHub, skal du forbinde din GitHub-konto til din computer via SSH.  
-Se vores guide: [SSH Guide](src/docs/gitSSHGuide.md)
+Se vores guide: [[SSH Guide]]
 
 ---
 
