@@ -1,0 +1,2 @@
+- [The official guide and documentation](https://git-scm.com/learn)
+- [Github guides to git](https://github.com/git-guides)
