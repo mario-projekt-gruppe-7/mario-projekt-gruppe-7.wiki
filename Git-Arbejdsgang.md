@@ -1,20 +1,67 @@
-hmm, something odd, i dont nest them but they appear nested, how does it work
-
-
 <details>
 <summary>   Terminal </summary>
 
 <details>
-<summary>   ↳ ... Mac</summary>
+<summary>   ↳ ... bash (Mac) </summary>
+
 
 #### Create and go to feature branch
+```bash
+git checkout -b feature_taskName
+```
 #### Add
+```bash
+git add .
+```
 #### Commit 
+```bash
+git commit -m "feature_taskName"
+```
 #### Push
-#### Create pull request
-#### Add pull request to task
-#### Review and merge pull request with main
+```bash
+git commit -m feature_taskName
+```
+#### Create pull request and connect pull request to task
+Make sure you have Github Client installed (with homebrew) and configured. 
+```bash
+gh pr create
+```  
+...and navigate, or alternatively use ...
+```bash
+gh pr create --base main --head feature/your-branch --title "Your title" --body "Closes #123"
+```
+
+#### Review pull request 
+
+```bash
+gh pr view 123
+```
+you can also add `--web` to open in GitHub
+
+#### Request changes to pull request
+
+```bash
+gh pr review 123 --request-changes -b "Needs more tests"
+```
+
+#### Approve pull request 
+
+```bash
+gh pr view 123 --approve
+```
+
+### and merge pull request with main
+
+```bash
+gh pr merge 123
+```
+Here you can add `--merge` `--squash` or `--rebase`  
+
 #### Go to main branch
+```bash
+git checkout main
+```
+
 
 </details>
 
@@ -22,6 +69,7 @@ hmm, something odd, i dont nest them but they appear nested, how does it work
 
 <summary>   ↳ ... Windows</summary>
 
+
 #### Create and go to feature branch
 #### Add
 #### Commit 
@@ -30,6 +78,8 @@ hmm, something odd, i dont nest them but they appear nested, how does it work
 #### Add pull request to task
 #### Review and merge pull request with main
 #### Go to main branch
+
+
 
 </details>
 
@@ -45,13 +95,20 @@ hmm, something odd, i dont nest them but they appear nested, how does it work
 <summary>   ↳ ... ... Mac</summary>
 
 #### Create and go to feature branch
+`⌘` + `Shift` + `A` → type “New Branch”
+you can also try a shortcut mapped to the Git widget navigation
 #### Add
+`⌘` + `Opt` + `A` (you can skip this)
 #### Commit 
+`⌘`+`K`
 #### Push
-#### Create pull request
-#### Add pull request to task
+`⌘`+`Opt`+`K`
+#### Create pull request and add it to task
+`⌘` + `Shift` + `A` → type “Create Pull Request”. Type "Closes #123" in the pull request description
 #### Review and merge pull request with main
+`⌘` + `Shift` + `A` → type “Pull Requests”. Continue through the GUI, you are on your own here. You might have to configure before doing this. 
 #### Go to main branch
+`⌘` + `Shift` + `A` → type “git branches”. Select `main`
 
 </details>
 
@@ -60,13 +117,20 @@ hmm, something odd, i dont nest them but they appear nested, how does it work
 <summary>   ↳ ... ... Windows</summary>
 
 #### Create and go to feature branch
+`Ctrl` + `Shift` + `A` → type “New Branch”
+you can also try a shortcut mapped to the Git widget navigation
 #### Add
+`Ctrl` + `Alt` + `A`  (you can skip this)
 #### Commit 
+`Ctr`+`K`
 #### Push
-#### Create pull request
-#### Add pull request to task
+`Ctr`+`Shift`+`K`
+#### Create pull request and add it to task
+`Ctrl` + `Shift` + `A` → type “Create Pull Request”. Type "Closes #123" in the pull request description
 #### Review and merge pull request with main
+`Ctrl` + `Shift` + `A` → type “Pull Requests”. Continue through the GUI, you are on your own here. You might have to configure before doing this. 
 #### Go to main branch
+`Ctrl` + `Shift` + `A` → type “git branches”. Select `main`
 
 </details>
 
