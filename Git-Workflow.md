@@ -93,6 +93,8 @@ git checkout main
 </details>
 
 <details>
+<summary>IDE </summary>
+<details>
 <summary>... ↳ IntelliJ</summary>
 
 <details>
@@ -151,6 +153,7 @@ you can also try a shortcut mapped to the Git widget navigation
 #### Add pull request to task
 #### Review and merge pull request with main
 #### Go to main branch
+</details>
 </details>
 </details>
 
