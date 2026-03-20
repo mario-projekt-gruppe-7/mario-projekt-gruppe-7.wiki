@@ -15,3 +15,5 @@ Følg den officielle [Scrum Guide](https://scrumguides.org/docs/scrumguide/v2020
 Se [[Sprint 1]]
 
 Se [[modeller]]
+
+[[Git Arbejdsgang]]
