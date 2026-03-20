@@ -141,7 +141,7 @@ you can also try a shortcut mapped to the Git widget navigation
 </details>
 </details>
 <details>
- <summary> ... ↳ GUI navigation </summary>
+ <summary> ... ... ↳ GUI navigation </summary>
 
 #### Create and go to feature branch
 #### Add
